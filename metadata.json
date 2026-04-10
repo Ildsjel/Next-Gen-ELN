@@ -1,0 +1,5 @@
+{
+  "name": "SciOS",
+  "description": "A Scientific Operating System (SciOS) prototype featuring native AI with GxP audit trails, real-time deviation detection, and automated protocol generation.",
+  "requestFramePermissions": []
+}
